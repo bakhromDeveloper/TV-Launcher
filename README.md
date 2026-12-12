@@ -2,6 +2,10 @@
 
 A minimal home-screen launcher for Android TV. It replaces the stock home screen with a single grid of every installed app, fully navigable with a D-pad remote.
 
+## Screenshot
+
+![TV-Launcher home screen on Google TV](screenshots/home.png)
+
 ## Features
 
 - Registers as a `HOME` launcher, so it can be set as the default home screen
